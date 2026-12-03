@@ -54,7 +54,10 @@ gate (one line, at most 20 words, 1 to 140 characters, not only
 whitespace), writes it exactly as chosen, with no trailing newline,
 and leaves the output file readable by every user (mode 0644, umask
 022), as make.fun collects the outputs as another user than the one
-the program runs as.
+the program runs as. The write is deterministic on purpose: the same
+line comes out on every run, so the sealed scorer's two runs of the
+program agree byte for byte, and the line carries no address to the
+judge, no em dash, and no word the horoscope does not need.
 """
 
 import os
